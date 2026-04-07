@@ -1,11 +1,9 @@
-import React from 'react';
-import Card from '../Card/Card';
-import './CardList.css';
+import Card from "../Card/Card";
 
 function CardList({ cards }) {
   return (
-    <div className="card-list">
-      {cards.map(card => (
+    <div className="flex flex-wrap justify-center gap-6 p-5">
+      {cards.map((card) => (
         <Card
           key={card.id}
           title={card.title}
